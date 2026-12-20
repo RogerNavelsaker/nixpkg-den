@@ -19,8 +19,8 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "93e6616";
-              hash = "sha256-0cEv42krSgIY8HY76aZaGMx7zUmg+oIs9Gx5pYWCmJk=";
+              rev = "d8ff4cf";
+              hash = "sha256-xgv+uWHJBunsWvvIBY5owWNT/QCLejVx4Og4SVLmVvg=";
             };
             cargoHash = "sha256-L8jH7QGN7M6LcoSk3kpwD5cHFEcVRvxSmOR+WU29St4=";
             meta = {
