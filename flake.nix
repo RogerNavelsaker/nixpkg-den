@@ -25,10 +25,10 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "2bbaf54";
-              hash = "sha256-G25RyTkvTAcaDHUwA1LR/J1uKmFGdwgLzS1ijmit/N8=";
+              rev = "d043494";
+              hash = "sha256-1+DZrFafr40LuUkvfchXokDB4mxtRGFjZKaPGuLvM9Y=";
             };
-            cargoHash = "sha256-L8jH7QGN7M6LcoSk3kpwD5cHFEcVRvxSmOR+WU29St4=";
+            cargoHash = "sha256-TTVOLMn8YSCqGSo+6Du8yZXRur1fCTY1x7Bs89OBzOg=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
             postInstall = ''
               wrapProgram $out/bin/den --prefix PATH : ${pkgs.lib.makeBinPath [ mvs ]}
