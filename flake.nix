@@ -19,10 +19,10 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "221c38e";
-              hash = "sha256-F863Cm3mz5+gIGzXH2IKL0Er8MI4gSQzyTc2ZKxq/pQ=";
+              rev = "93e6616";
+              hash = "sha256-0cEv42krSgIY8HY76aZaGMx7zUmg+oIs9Gx5pYWCmJk=";
             };
-            cargoHash = "sha256-2/t6yiIjeK1+6XyF6lqlm8oyX4jVkXdfa/tRbc7MvcU=";
+            cargoHash = "sha256-L8jH7QGN7M6LcoSk3kpwD5cHFEcVRvxSmOR+WU29St4=";
             meta = {
               description = "Flox-style stacked Nix + direnv developer environment CLI";
               license = with pkgs.lib.licenses; [ mit asl20 ];
