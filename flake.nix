@@ -29,8 +29,8 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "e15993f";
-              hash = "sha256-aF2zozKQTAv5C60/qReS+D6i1Zn4csElvyjch34hRI8=";
+              rev = "92a86d7";
+              hash = "sha256-4/hHEkvwodqHapkHgt0uU+UFNn0n/7A5N64WGwuUEMo=";
             };
             cargoHash = "sha256-sq1zMXzaMcPh+1zbFAvuPgGtet8JVTBu/CeDneNxpmE=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
