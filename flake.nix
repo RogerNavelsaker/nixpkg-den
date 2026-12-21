@@ -25,13 +25,13 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "70ad00c";
-              hash = "sha256-zQfMIIr7Ce648hJ8ALu8HUvulX7qX3rVGNnkTbfQMsE=";
+              rev = "20b0ef8";
+              hash = "sha256-zHe/6OwZWcEMncYrxXtmpHgP8g/jN4JDWe57rINJplE=";
             };
-            cargoHash = "sha256-TTVOLMn8YSCqGSo+6Du8yZXRur1fCTY1x7Bs89OBzOg=";
+            cargoHash = "sha256-ar1Bhe86uoSzmF8F+kNp6lncIlqDO3cISiq7WNPCWuY=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
             postInstall = ''
-              wrapProgram $out/bin/den --prefix PATH : ${pkgs.lib.makeBinPath [ mvs ]}
+              wrapProgram $out/bin/den --prefix PATH : ${pkgs.lib.makeBinPath [ mvs pkgs.direnv ]}
             '';
             meta = {
               description = "Flox-style stacked Nix + direnv developer environment CLI";
