@@ -35,7 +35,7 @@
             cargoHash = "sha256-oXW+A3JqvBxcOeMcUgxojZVpk8VOQLC+Z3ZtRFFqfkU=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
             postInstall = ''
-              wrapProgram $out/bin/den --prefix PATH : ${pkgs.lib.makeBinPath [ mvs pkgs.direnv direnv-instant.packages.${system}.default ]}
+              wrapProgram $out/bin/den --prefix PATH : ${pkgs.lib.makeBinPath [ mvs pkgs.direnv direnv-instant.packages.${system}.default pkgs.secretspec pkgs.process-compose pkgs.just ]}
             '';
             meta = {
               description = "Flox-style stacked Nix + direnv developer environment CLI";
