@@ -29,13 +29,13 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "9e21b0f";
-              hash = "sha256-TRmEodYoQqxqT/sximqWkXa9HNZr/NEJk3nnkS+tJNc=";
+              rev = "2f659a6";
+              hash = "sha256-wGbToLIUT2MFhSn1Al3EjKjqcoUKV8l3QVfsh+UUwhE=";
             };
             cargoHash = "sha256-oXW+A3JqvBxcOeMcUgxojZVpk8VOQLC+Z3ZtRFFqfkU=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
             postInstall = ''
-              wrapProgram $out/bin/den --prefix PATH : ${pkgs.lib.makeBinPath [ mvs pkgs.direnv direnv-instant.packages.${system}.default pkgs.secretspec pkgs.process-compose pkgs.just ]}
+              wrapProgram $out/bin/den --suffix PATH : ${pkgs.lib.makeBinPath [ mvs pkgs.direnv direnv-instant.packages.${system}.default pkgs.secretspec pkgs.process-compose pkgs.just ]}
             '';
             meta = {
               description = "Flox-style stacked Nix + direnv developer environment CLI";
