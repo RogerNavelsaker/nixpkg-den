@@ -29,7 +29,7 @@
               rev = "af88c4d";
               hash = "sha256-BSZv8rxh8F83c1VyPdc7lNcBl4DwFT3fd4Mqu2ya6aQ=";
             };
-            cargoHash = "sha256-ar1Bhe86uoSzmF8F+kNp6lncIlqDO3cISiq7WNPCWuY=";
+            cargoHash = "sha256-oXW+A3JqvBxcOeMcUgxojZVpk8VOQLC+Z3ZtRFFqfkU=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
             postInstall = ''
               wrapProgram $out/bin/den --prefix PATH : ${pkgs.lib.makeBinPath [ mvs pkgs.direnv direnv-instant.packages.${system}.default ]}
