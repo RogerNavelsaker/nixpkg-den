@@ -29,10 +29,10 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "1ea4103";
-              hash = "sha256-RJfRGoYuTZK+FlDFMB9ltXvdv61DFKd2lr2VDDJMoqo=";
+              rev = "c790e59";
+              hash = "sha256-Apy+nKoGtEeFlmLSNHXtvDX1RtmAO39+mqAgTXDY26o=";
             };
-            cargoHash = "sha256-oXW+A3JqvBxcOeMcUgxojZVpk8VOQLC+Z3ZtRFFqfkU=";
+            cargoHash = "sha256-sq1zMXzaMcPh+1zbFAvuPgGtet8JVTBu/CeDneNxpmE=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
             postInstall = ''
               wrapProgram $out/bin/den --suffix PATH : ${pkgs.lib.makeBinPath [ mvs pkgs.direnv direnv-instant.packages.${system}.default pkgs.secretspec pkgs.process-compose pkgs.just ]}
