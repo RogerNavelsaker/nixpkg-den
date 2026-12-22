@@ -17,7 +17,7 @@
 
   outputs = { self, nixpkgs, multiverse, direnv-instant }:
     let
-      systems = [ "x86_64-linux" ];
+      systems = [ "x86_64-linux" "aarch64-linux" "aarch64-darwin" ];
       forAllSystems = nixpkgs.lib.genAttrs systems;
       packagesFor = system:
         let
@@ -29,8 +29,8 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "7dbc951";
-              hash = "sha256-HJPWLPvsYS1/ROff9Y/Hp3h7WUdwygFyuPkcm4xZ5CY=";
+              rev = "02012fd";
+              hash = "sha256-MJsijTvR8ZI/wsspkav/2tdG8VN8rds1m24uhtGmOxg=";
             };
             cargoHash = "sha256-sq1zMXzaMcPh+1zbFAvuPgGtet8JVTBu/CeDneNxpmE=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
