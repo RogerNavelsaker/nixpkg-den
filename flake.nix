@@ -22,15 +22,15 @@
       packagesFor = system:
         let
           pkgs = import nixpkgs { inherit system; };
-          mvs = multiverse.packages.${system}.default or multiverse.packages.${system}.mvs;
+          mvs = multiverse.packages.${system}.mvs;
           den = pkgs.rustPlatform.buildRustPackage {
             pname = "den";
             version = "0.2.0";
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "e9d61a51fff8b06a9789b4f02c1bf33729247b31";
-              hash = "sha256-xnXhSGhhEt5nLbDKb2vQhK2V9z8FBUAa+/ewzpCc1pU=";
+              rev = "27c491e46056f125fe1a7092d4941d9c164ee976";
+              hash = "sha256-iduS4t0h3jNzHXo/h908ER97wvxjlC6d+BA/7R7wUj8=";
             };
             cargoHash = "sha256-sq1zMXzaMcPh+1zbFAvuPgGtet8JVTBu/CeDneNxpmE=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
