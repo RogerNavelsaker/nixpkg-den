@@ -25,14 +25,14 @@
           mvs = multiverse.packages.${system}.mvs;
           den = pkgs.rustPlatform.buildRustPackage {
             pname = "den";
-            version = "0.2.0";
+            version = "0.3.0";
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "27c491e46056f125fe1a7092d4941d9c164ee976";
-              hash = "sha256-iduS4t0h3jNzHXo/h908ER97wvxjlC6d+BA/7R7wUj8=";
+              rev = "81fb6211b2393b929067f9735777c53b7e353c20";
+              hash = "sha256-OTvtnC2hri2bpUwGkGnW+fM6IlL7uws819HNT8P7vCY=";
             };
-            cargoHash = "sha256-sq1zMXzaMcPh+1zbFAvuPgGtet8JVTBu/CeDneNxpmE=";
+            cargoHash = "sha256-CPvsqNLeuwZt4GsTHBoJCr03cO2QwCCifWYhngI9hqE=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
             nativeCheckInputs = [ pkgs.git ];
             postInstall = ''
