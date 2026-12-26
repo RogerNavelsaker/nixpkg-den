@@ -29,12 +29,14 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "81fb6211b2393b929067f9735777c53b7e353c20";
-              hash = "sha256-OTvtnC2hri2bpUwGkGnW+fM6IlL7uws819HNT8P7vCY=";
+              rev = "578ef5a40f77959cfe9658ffb3691d92165006f1";
+              hash = "sha256-ze95tkFThi2kwTwvFlSSzoYWYJmUiFY6RpROkDNevkY=";
             };
             cargoHash = "sha256-CPvsqNLeuwZt4GsTHBoJCr03cO2QwCCifWYhngI9hqE=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
             nativeCheckInputs = [ pkgs.git ];
+            # upstream test needs touch in /usr/bin:/bin, absent in nix sandbox
+            checkFlags = [ "--skip=empty_editor_falls_back_to_vi" ];
             postInstall = ''
               wrapProgram $out/bin/den --suffix PATH : ${pkgs.lib.makeBinPath [ mvs pkgs.direnv direnv-instant.packages.${system}.default pkgs.secretspec pkgs.process-compose pkgs.just ]}
             '';
