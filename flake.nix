@@ -29,10 +29,10 @@
             src = pkgs.fetchFromGitHub {
               owner = "RogerNavelsaker";
               repo = "den";
-              rev = "8907d98590bedb77eb790e3845d54c1952af2ae6";
-              hash = "sha256-Tf4n4NMpwqdhr/tNBPY73R+dLqWH9aCgQrJknAFAJmU=";
+              rev = "687b2144b18382ff37ac2a801b70d76ddb5edf23";
+              hash = "sha256-nhQ0+v2u+Mu6bHSUp8uuILik7caynKlww/6EW9hWNaA=";
             };
-            cargoHash = "sha256-7c3k9XrhfK+PYSn+LnQW30OnUtM4FNvBbiQpE8Wqxp8=";
+            cargoHash = "sha256-l0PMwebMAVvHBHbYp5buKqTA0JaxUldkYivmHOSrr+4=";
             nativeBuildInputs = [ pkgs.makeWrapper ];
             nativeCheckInputs = [ pkgs.git ];
             postInstall = ''
