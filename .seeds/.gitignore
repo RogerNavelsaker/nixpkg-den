@@ -2,3 +2,10 @@
 *.tmp.*
 *.lock.stale.*
 *.bak
+
+# Seeds CLI runtime database cache, sidecars, and lock.
+/index.db
+/index.db-wal
+/index.db-shm
+/index.db.source.jsonl
+/lock
